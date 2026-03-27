@@ -15,7 +15,7 @@
 
 
 ## About
-template is a template for my projects
+t is a template for my projects
 
 <details>
 <summary>Template</summary>
